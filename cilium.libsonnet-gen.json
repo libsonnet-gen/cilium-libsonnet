@@ -1,0 +1,10 @@
+{
+  "description": "cilium jsonnet library",
+  "groups": "cilium.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/cilium/cilium",
+    "crdPath": "pkg/k8s/apis/cilium.io/client/crds/v2",
+    "versionLimit": 4
+  }
+}
